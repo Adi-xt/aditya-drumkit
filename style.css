@@ -1,0 +1,101 @@
+
+body {
+  text-align: center;
+  background-color: #4666c0;
+}
+
+h1 {
+ 
+      font-size: 4rem;
+      color: #dbeafe;
+      text-shadow: 3px 3px 10px rgba(0, 0, 0, 0.3);
+      margin-bottom: 50px;
+      animation: pulse 2s ease-in-out infinite;
+      text-shadow: 3px 0 #14ea3b;
+}
+@keyframes pulse {
+      0%, 100% {
+        transform: scale(1);
+      }
+      50% {
+        transform: scale(1.05);
+      }
+}
+
+footer {
+  color: #dbedf3;
+  font-family: sans-serif;
+}
+.w {
+  background-image: url("..//image/tom1.png");
+}
+.a {
+  background-image: url("..//image/tom2.png");
+}
+.s {
+  background-image: url("../image/tom3.png");
+}
+.d {
+  background-image: url("../image/tom4.png");
+}
+
+.j {
+  background-image: url("../image/snare.png");
+}
+.k {
+  background-image: url("../image/crash.png");
+}
+.l {
+  background-image: url("../image/kick.png");
+}
+
+.set {
+  margin: 10% auto;
+}
+
+.drum {
+  width: 150px;
+  height: 150px;
+  font-size: 5rem;
+  font-family: "Arvo", cursive;
+  line-height: 2;
+  font-weight: 900;
+  color: #da0463;
+  border-radius: 15px;
+  text-shadow: 3px 0 #dbedf3;
+  text-align: center;
+  margin: 10px;
+  background-color: white;
+  border: 10px solid #414e6c;
+}
+
+.drum:hover {
+      background: #f0f9ff;
+      transform: translateY(-5px);
+      box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+    }
+
+    .drum:active,
+    .drum.pressed {
+      transform: scale(0.9);
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+      background: #dbeafe;
+}
+
+
+.pressed {
+  box-shadow: 0 3px 4px 0 #DBEDF3;
+  opacity: 0.5;
+}
+
+@media (max-width: 768px) {
+      h1 {
+        font-size: 2.5rem;
+      }
+      
+      .drum {
+        width: 90px;
+        height: 90px;
+        font-size: 2rem;
+      }
+}
